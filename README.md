@@ -15,7 +15,7 @@
 | SCL | GPIO6  |
 | SDA | GPOI7  |
 | RES | GPOI4  |
-! DC  | GPOI11 |
+| DC  | GPOI11 |
 | BLK | GPOI5  |
 
 # Main Code File
