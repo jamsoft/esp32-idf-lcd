@@ -18,6 +18,23 @@
 ! DC  | GPOI11 |
 | BLK | GPOI5  |
 
+# Main Code File
+
+[Main Code File](https://github.com/jamsoft/esp32-idf-lcd/blob/main/main/spi_master_example_main.c)
+
+Values that have been updated:
+
+```
+#define PIN_NUM_CLK  6
+#define PIN_NUM_CS   10
+
+#define PIN_NUM_DC   11
+#define PIN_NUM_RST  4
+#define PIN_NUM_BCKL 5
+
+#define LCD_BK_LIGHT_ON_LEVEL   1
+```
+
 # Exception
 ```
 ESP-ROM:esp32c6-20220919
