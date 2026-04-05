@@ -9,6 +9,7 @@
 # Current Hardware Pin Mapping
 
 | LCD | C6     |
+|-----|--------|
 | GND | GND    | 
 | VCC | 3V3    |
 | SCL | GPIO6  |
@@ -18,7 +19,7 @@
 | BLK | GPOI5  |
 
 # Exception
-
+```
 ESP-ROM:esp32c6-20220919
 Build:Sep 19 2022
 rst:0x8 (TG1_WDT_HPSYS),boot:0xc (SPI_FAST_FLASH_BOOT)
@@ -77,7 +78,7 @@ I (242) sleep_gpio: Enable automatic switching of GPIO sleep configuration
 I (249) main_task: Started on CPU0
 I (249) main_task: Calling app_main()
 W (249) spi_common: GPIO 25 is conflict with others and be overwritten
-
+```
 # Breadboard Images
 
 ![Image 1](20260405_180806.jpg)
